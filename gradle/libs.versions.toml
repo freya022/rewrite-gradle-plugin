@@ -1,0 +1,10 @@
+[versions]
+jackson = "2.22.0"
+kotlin = "2.4.0"
+
+[libraries]
+openrewrite-bom = "org.openrewrite.recipe:rewrite-recipe-bom:3.34.0"
+
+[plugins]
+kotlin = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+openrewrite = "org.openrewrite.rewrite:7.36.0"
